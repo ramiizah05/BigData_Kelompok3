@@ -1,0 +1,9 @@
+imbalanced-learn==0.14.2
+Jinja2==3.1.6
+joblib==1.6.0
+matplotlib==3.10.9
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==25.0.1
+scikit-learn==1.7.2
+streamlit==1.65.0

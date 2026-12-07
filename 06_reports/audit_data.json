@@ -1,0 +1,26 @@
+{
+  "waktu_audit": "2026-12-07T13:55:46",
+  "jumlah_baris": 284807,
+  "jumlah_kolom": 31,
+  "kolom_tambahan": [],
+  "kolom_non_numerik": [],
+  "label_unik": [
+    0,
+    1
+  ],
+  "distribusi_kelas_raw": {
+    "0": 284315,
+    "1": 492
+  },
+  "fraud_rate_raw_pct": 0.1727485630620034,
+  "nilai_kosong_total": 0,
+  "nilai_kosong_per_kolom": {},
+  "duplikat_total": 1081,
+  "duplikat_fraud": 19,
+  "grup_fitur_sama_label_beda": 0,
+  "amount_negatif": 0,
+  "amount_nol": 1825,
+  "time_negatif": 0,
+  "time_maks_detik": 172792.0,
+  "time_maks_jam": 47.99777777777778
+}

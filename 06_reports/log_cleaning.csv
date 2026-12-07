@@ -1,0 +1,4 @@
+langkah,baris_dihapus,fraud_dihapus
+hapus duplikat identik,1081,19.0
+hapus Amount negatif,0,
+"hapus label di luar {0,1}",0,
